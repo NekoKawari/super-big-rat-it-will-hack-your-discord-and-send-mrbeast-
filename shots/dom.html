@@ -1,0 +1,353 @@
+﻿<!DOCTYPE html>
+<html lang="en" style="--stage-scale: 0.4775; --accent: #8b7cf6; --accent-rgb: 139, 124, 246;"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>TimDLC ΓÇö a Minecraft 26.3 client</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="menu-open">
+<svg aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <symbol id="logo-mark" viewBox="0 0 100 100">
+    <path d="M29 20h42c7.2 0 13 5.6 13 12.6 0 7-5.8 12.6-13 12.6H61v30.2c0 8-5.6 14.6-13.5 14.6S34 83.4 34 75.4V45.2h-5c-7.2 0-13-5.6-13-12.6C16 25.6 21.8 20 29 20Z" fill="currentColor"></path>
+    <path d="M21.5 66.6C9.9 74.8 16.8 88.6 40 88.2c23.7-.4 48.9-16.5 45.7-33.7-1.1-6.2-7.5-8.8-14.4-5.7" fill="none" stroke="currentColor" stroke-width="8.6" stroke-linecap="round"></path>
+  </symbol>
+
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M3.5 10.6 12 3.4l8.5 7.2V20a1 1 0 0 1-1 1h-5v-6h-5v6h-5a1 1 0 0 1-1-1Z"></path></symbol>
+  <symbol id="i-swords" viewBox="0 0 24 24"><path d="M14.6 17.5 3 5.9V3h2.9l11.6 11.6"></path><path d="m13.2 18.9 5.7-5.7M16.3 16.3l4.2 4.2M18.7 21.1l2.4-2.4"></path><path d="M14.6 6.5 18.1 3H21v2.9l-3.5 3.5M5 14.2l4.8 4.8"></path></symbol>
+  <symbol id="i-speed" viewBox="0 0 24 24"><path d="M3 7.5h10M3 12h13.5M3 16.5h8.5"></path><path d="m16.5 7.5 4 4.5-4 4.5"></path></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.4 12S6 5.6 12 5.6 21.6 12 21.6 12 18 18.4 12 18.4 2.4 12 2.4 12Z"></path><circle cx="12" cy="12" r="3.1"></circle></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.8"></circle><path d="M4.2 21c0-3.9 3.5-6.3 7.8-6.3s7.8 2.4 7.8 6.3"></path></symbol>
+  <symbol id="i-cube" viewBox="0 0 24 24"><path d="M12 2.6 21 7v10l-9 4.4L3 17V7Z"></path><path d="m3 7 9 4.4L21 7M12 11.4V21.4"></path></symbol>
+  <symbol id="i-monitor" viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="13" rx="2"></rect><path d="M8 21h8M12 17v4"></path></symbol>
+  <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="m12 2.5 1.7 5.8 5.8 1.7-5.8 1.7L12 17.5l-1.7-5.8L4.5 10l5.8-1.7Z"></path><path d="m19 16 .8 2.2 2.2.8-2.2.8L19 22l-.8-2.2-2.2-.8 2.2-.8Z"></path></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.4"></circle><path d="M2.6 21c0-3.6 3-5.6 6.4-5.6s6.4 2 6.4 5.6"></path><path d="M15.7 5.5a3.4 3.4 0 0 1 0 6.7M17.3 15.8c2.5.5 4.1 2.3 4.1 5.2"></path></symbol>
+  <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.6V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.6 1.7 1.7 0 0 0-1.9.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.6-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.6-1.1 1.7 1.7 0 0 0-.3-1.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.9.3H9a1.7 1.7 0 0 0 1-1.6V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.6 1.7 1.7 0 0 0 1.9-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.9V9a1.7 1.7 0 0 0 1.6 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1Z"></path></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3a15 15 0 0 1 0 18 15 15 0 0 1 0-18Z"></path></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5.2l3.1 1.9"></path></symbol>
+  <symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 22c4 0 7-2.8 7-6.5 0-3.5-2.2-5.5-4-7.5-1.4-1.6-2.3-3.2-2.3-5.5-2.5 1.2-4.2 4-4.2 6.6 0 1.4.5 2.3 1.2 3.1-1.4-.2-2.2-1.1-2.7-2.3-.6 1.4-1 2.9-1 4.6C6 19 8.5 22 12 22Z"></path></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5Z"></path><path d="m3 12 9 5 9-5M3 16l9 5 9-5"></path></symbol>
+  <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"></path></symbol>
+  <symbol id="i-pencil" viewBox="0 0 24 24"><path d="M17 3.5 20.5 7 8 19.5l-5 1 1-5Z"></path><path d="m14.2 6.3 3.5 3.5"></path></symbol>
+  <symbol id="i-signal" viewBox="0 0 24 24"><path d="M4 20v-4M9.3 20v-8M14.6 20V8M20 20V4"></path></symbol>
+  <symbol id="i-heart-pulse" viewBox="0 0 24 24"><path d="M20.8 5.6a5.5 5.5 0 0 0-7.8 0L12 6.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 22l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8Z"></path><path d="M3.5 12H8l1.5-3 2.5 6 2-3h6.5"></path></symbol>
+  <symbol id="i-headset" viewBox="0 0 24 24"><path d="M4 14v-2a8 8 0 0 1 16 0v2"></path><rect x="2.5" y="13" width="4" height="7" rx="2"></rect><rect x="17.5" y="13" width="4" height="7" rx="2"></rect></symbol>
+  <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="m16 8-2.5 5.5L8 16l2.5-5.5Z"></path></symbol>
+  <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M7 18a4.5 4.5 0 0 1-.6-9A6 6 0 0 1 18 10.5 3.75 3.75 0 0 1 17.5 18Z"></path></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M19 5l-1.5 1.5M6.5 17.5 5 19"></path></symbol>
+  <symbol id="i-rain" viewBox="0 0 24 24"><path d="M7 15a4.5 4.5 0 0 1-.6-9A6 6 0 0 1 18 7.5 3.75 3.75 0 0 1 17.5 15Z"></path><path d="m8 18-1 3M12 18l-1 3M16 18l-1 3"></path></symbol>
+  <symbol id="i-wind" viewBox="0 0 24 24"><path d="M3 8h11a3 3 0 1 0-3-3M3 12h16a3 3 0 1 1-3 3M3 16h7a2 2 0 1 1-2 2"></path></symbol>
+  <symbol id="i-crosshair" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"></circle><path d="M12 2v4M12 18v4M2 12h4M18 12h4"></path></symbol>
+  <symbol id="i-keyboard" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2"></rect><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M6 14h.01M18 14h.01M9 14h6"></path></symbol>
+  <symbol id="i-cursor" viewBox="0 0 24 24"><path d="M5 3.2 19 12l-6.1.8 3.5 5.9-2.5 1.5-3.5-6L5 18Z"></path></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"></rect><rect x="14" y="3" width="7" height="7" rx="1"></rect><rect x="3" y="14" width="7" height="7" rx="1"></rect><rect x="14" y="14" width="7" height="7" rx="1"></rect></symbol>
+  <symbol id="i-wifi" viewBox="0 0 24 24"><path d="M2 8.5a15 15 0 0 1 20 0M5 12a10 10 0 0 1 14 0M8.5 15.5a5 5 0 0 1 7 0"></path><circle cx="12" cy="19" r="1" fill="currentColor" stroke="none"></circle></symbol>
+  <symbol id="i-sword" viewBox="0 0 24 24"><path d="M14 3h7v7L9 22l-4-4Z"></path><path d="M14 3v7h7M7 14l3 3"></path></symbol>
+  <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4.5 4.5L19 7"></path></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"></path></symbol>
+  <symbol id="i-dots" viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.5" fill="currentColor" stroke="none"></circle><circle cx="12" cy="12" r="1.5" fill="currentColor" stroke="none"></circle><circle cx="19" cy="12" r="1.5" fill="currentColor" stroke="none"></circle></symbol>
+  <symbol id="i-rotate" viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2 6M20 4v7h-7"></path></symbol>
+  <symbol id="i-message" viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 0 1-12.5 7.5L3 21l2-5.5A8.5 8.5 0 1 1 21 11.5Z"></path></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"></path></symbol>
+  <symbol id="i-chip" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"></rect><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"></path><rect x="9.5" y="9.5" width="5" height="5" rx="1"></rect></symbol>
+  <symbol id="i-flask" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6L4.5 18a2 2 0 0 0 1.7 3h11.6a2 2 0 0 0 1.7-3L14 9V3"></path><path d="M7.5 15h9"></path></symbol>
+  <symbol id="i-activity" viewBox="0 0 24 24"><path d="M3 12h4l2-6 4 12 2-6h6"></path></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 20 6v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6Z"></path></symbol>
+  <symbol id="i-palette" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18c1.5 0 2-1 2-2 0-1.5 1-2 2-2h1a4 4 0 0 0 4-4c0-5.5-4.5-10-9-10Z"></path><circle cx="7.5" cy="11" r="1" fill="currentColor" stroke="none"></circle><circle cx="10" cy="7" r="1" fill="currentColor" stroke="none"></circle><circle cx="14" cy="7" r="1" fill="currentColor" stroke="none"></circle><circle cx="17" cy="11" r="1" fill="currentColor" stroke="none"></circle></symbol>
+  <symbol id="i-volume" viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4Z"></path><path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"></path></symbol>
+  <symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"></circle><path d="M11 12 20 3M16 7l2 2M14 9l2 2"></path></symbol>
+  <symbol id="i-flip" viewBox="0 0 24 24"><path d="M12 3v18M8 7 3 12l5 5M16 7l5 5-5 5"></path></symbol>
+  <symbol id="i-trend" viewBox="0 0 24 24"><path d="m3 17 6-6 4 4 8-8"></path><path d="M15 7h6v6"></path></symbol>
+  <symbol id="i-zap" viewBox="0 0 24 24"><path d="M13 2 4 14h6l-1 8 9-12h-6Z"></path></symbol>
+  <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><path d="m21 15-5-5L5 21"></path></symbol>
+  <symbol id="i-music" viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"></path><circle cx="6" cy="18" r="3"></circle><circle cx="18" cy="16" r="3"></circle></symbol>
+  <symbol id="i-monitor-small" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="1.5"></rect><path d="M8 20h8M12 16v4"></path></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5Z"></path><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"></path></symbol>
+  <symbol id="i-command" viewBox="0 0 24 24"><path d="M9 6a3 3 0 1 0-3 3h12a3 3 0 1 0-3-3v12a3 3 0 1 0 3-3H6a3 3 0 1 0 3 3Z"></path></symbol>
+  <symbol id="i-gift" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="4" rx="1"></rect><path d="M5 12v9h14v-9M12 8v13"></path><path d="M12 8c-2-4-7-4-7-1 0 2 4 1 7 1ZM12 8c2-4 7-4 7-1 0 2-4 1-7 1Z"></path></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3 6.5 6.5 0 0 0 21 12.8Z"></path></symbol>
+
+  <!-- ΓöÇΓöÇ Pixel avatars ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ -->
+  <symbol id="avatar-player" viewBox="0 0 8 8">
+    <rect width="8" height="8" fill="#2a1a16"></rect>
+    <rect x="1" y="1" width="6" height="6" fill="#6b4a3a"></rect>
+    <rect x="1" y="1" width="6" height="1.6" fill="#3a241d"></rect>
+    <rect x="1" y="2.6" width="1" height="2.8" fill="#3a241d"></rect>
+    <rect x="6" y="2.6" width="1" height="2.8" fill="#3a241d"></rect>
+    <rect x="2.1" y="3.2" width="1.2" height="1.2" fill="#efe9de"></rect>
+    <rect x="4.7" y="3.2" width="1.2" height="1.2" fill="#efe9de"></rect>
+    <rect x="3" y="5.1" width="2" height=".8" fill="#42291f"></rect>
+    <rect x="1" y="7" width="6" height="1" fill="#d9b13e"></rect>
+  </symbol>
+  <symbol id="avatar-friend1" viewBox="0 0 8 8">
+    <rect width="8" height="8" fill="#2a1c22"></rect>
+    <rect x="1" y="1" width="6" height="6" fill="#f1c9b5"></rect>
+    <rect x="1" y="1" width="6" height="1.8" fill="#ef8baa"></rect>
+    <rect x="1" y="2.8" width="1.1" height="2.6" fill="#ef8baa"></rect>
+    <rect x="5.9" y="2.8" width="1.1" height="2.6" fill="#ef8baa"></rect>
+    <rect x="2.2" y="3.3" width="1.2" height="1.2" fill="#24161c"></rect>
+    <rect x="4.6" y="3.3" width="1.2" height="1.2" fill="#24161c"></rect>
+    <rect x="3.1" y="5.2" width="1.8" height=".7" fill="#8a4557"></rect>
+    <rect x="1" y="7" width="6" height="1" fill="#e8e3ea"></rect>
+  </symbol>
+  <symbol id="avatar-friend2" viewBox="0 0 8 8">
+    <rect width="8" height="8" fill="#2a2418"></rect>
+    <rect x="1" y="1" width="6" height="6" fill="#f6d7c3"></rect>
+    <rect x="1" y="1" width="6" height="1.7" fill="#f0cf67"></rect>
+    <rect x="1" y="2.7" width=".9" height="1.8" fill="#f0cf67"></rect>
+    <rect x="6.1" y="2.7" width=".9" height="1.8" fill="#f0cf67"></rect>
+    <rect x="2.1" y="3.3" width="1.2" height="1.2" fill="#2a1a20"></rect>
+    <rect x="4.7" y="3.3" width="1.2" height="1.2" fill="#2a1a20"></rect>
+    <rect x="1.8" y="4.8" width="1" height=".6" fill="#ee9a9a"></rect>
+    <rect x="5.2" y="4.8" width="1" height=".6" fill="#ee9a9a"></rect>
+    <rect x="3.2" y="5.4" width="1.6" height=".6" fill="#6b3b3b"></rect>
+    <rect x="1" y="7" width="6" height="1" fill="#7aa3e8"></rect>
+  </symbol>
+  <symbol id="avatar-friend3" viewBox="0 0 8 8">
+    <rect width="8" height="8" fill="#1c2230"></rect>
+    <rect x="1" y="1" width="6" height="6" fill="#d6a271"></rect>
+    <rect x="1" y="1" width="6" height="1.7" fill="#5c86e0"></rect>
+    <rect x="1" y="1" width="2" height="1.7" fill="#e8e3ea"></rect>
+    <rect x="5" y="1" width="2" height="1.7" fill="#d95c5c"></rect>
+    <rect x="2" y="3.4" width="4" height="1.2" fill="#1b1b1f"></rect>
+    <rect x="2.6" y="3.7" width=".8" height=".5" fill="#6d9ee8"></rect>
+    <rect x="4.6" y="3.7" width=".8" height=".5" fill="#6d9ee8"></rect>
+    <rect x="3.2" y="5.3" width="1.6" height=".6" fill="#6b3b3b"></rect>
+    <rect x="1" y="7" width="6" height="1" fill="#e8e3ea"></rect>
+  </symbol>
+  <symbol id="mini-player" viewBox="0 0 8 12">
+    <rect x="2" y="0" width="4" height="4" fill="#6b4a3a"></rect>
+    <rect x="2" y="0" width="4" height="1.4" fill="#3a241d"></rect>
+    <rect x="2.7" y="1.8" width=".8" height=".8" fill="#f0eadf"></rect>
+    <rect x="4.5" y="1.8" width=".8" height=".8" fill="#f0eadf"></rect>
+    <rect x="1.4" y="4" width="5.2" height="3.4" fill="#d9b13e"></rect>
+    <rect x="1.4" y="4" width="1" height="3.4" fill="#b18d2a"></rect>
+    <rect x="5.6" y="4" width="1" height="3.4" fill="#b18d2a"></rect>
+    <rect x="2.2" y="7.4" width="3.6" height="3.2" fill="#b8506e"></rect>
+    <rect x="2.2" y="10.4" width="3.6" height="1.2" fill="#e8e4e6"></rect>
+  </symbol>
+
+  <!-- ΓöÇΓöÇ Full body character ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ -->
+  <symbol id="player-full" viewBox="0 0 220 480">
+    <ellipse cx="110" cy="462" rx="64" ry="12" fill="#000" opacity=".45"></ellipse>
+    <ellipse cx="110" cy="260" rx="88" ry="180" fill="currentColor" opacity=".07"></ellipse>
+    <path d="M148 24h10c12 0 20 8 20 20v58c0 11-8 20-20 20h-10z" fill="#4b3127"></path>
+    <path d="M148 24h10c12 0 20 8 20 20v14h-30z" fill="#33201b"></path>
+    <rect x="62" y="18" width="88" height="104" fill="#6b4a3a"></rect>
+    <rect x="62" y="18" width="88" height="34" fill="#3a241d"></rect>
+    <rect x="62" y="52" width="14" height="70" fill="#3a241d"></rect>
+    <rect x="136" y="52" width="14" height="70" fill="#3a241d"></rect>
+    <rect x="76" y="22" width="18" height="6" fill="#2c1915"></rect>
+    <rect x="112" y="18" width="22" height="8" fill="#2c1915"></rect>
+    <rect x="150" y="52" width="6" height="18" fill="#2c1915"></rect>
+    <rect x="76" y="54" width="8" height="12" fill="#5a3b2e"></rect>
+    <rect x="128" y="54" width="8" height="12" fill="#5a3b2e"></rect>
+    <rect x="84" y="70" width="12" height="12" fill="#f0eadf"></rect>
+    <rect x="116" y="70" width="12" height="12" fill="#f0eadf"></rect>
+    <rect x="84" y="80" width="12" height="4" fill="#d8cfc0"></rect>
+    <rect x="116" y="80" width="12" height="4" fill="#d8cfc0"></rect>
+    <rect x="82" y="64" width="16" height="4" fill="#2a1712"></rect>
+    <rect x="114" y="64" width="16" height="4" fill="#2a1712"></rect>
+    <rect x="100" y="84" width="12" height="10" fill="#57382c"></rect>
+    <rect x="94" y="100" width="24" height="5" fill="#3a211b"></rect>
+    <rect x="98" y="105" width="16" height="3" fill="#2a1712"></rect>
+    <rect x="86" y="118" width="40" height="18" fill="#57382c"></rect>
+    <rect x="86" y="130" width="40" height="6" fill="#42291f"></rect>
+    <path d="M158 132h14c12 0 20 8 20 20v94c0 12-8 20-20 20h-14z" fill="#b18d2a"></path>
+    <path d="M56 132h100v134H56z" fill="#d9b13e"></path>
+    <path d="M76 132h60l-10 24H86z" fill="#c39c31"></path>
+    <rect x="86" y="156" width="40" height="4" fill="#a98322"></rect>
+    <path d="M56 132h18v134H56z" fill="#c9a235"></path>
+    <path d="M140 132h16v134h-16z" fill="#c9a235"></path>
+    <rect x="64" y="180" width="8" height="40" fill="#b18d2a" opacity=".5"></rect>
+    <rect x="148" y="180" width="6" height="46" fill="#9c7a22" opacity=".6"></rect>
+    <rect x="72" y="208" width="10" height="10" fill="#e4c257"></rect>
+    <rect x="126" y="200" width="12" height="8" fill="#e4c257"></rect>
+    <rect x="102" y="176" width="10" height="10" fill="#e4c257"></rect>
+    <rect x="88" y="240" width="44" height="30" fill="#57382c"></rect>
+    <rect x="88" y="252" width="44" height="5" fill="#42291f"></rect>
+    <path d="M24 148c0-9 7-16 16-16h16v132c0 11-8 18-18 18s-18-8-18-18V172z" fill="#d9b13e"></path>
+    <path d="M24 148c0-9 7-16 16-16h4v132c0 11-5 18-11 18-7 0-13-8-13-18V172z" fill="#c9a235"></path>
+    <path d="M24 246h32v30c0 11-7 18-16 18s-16-7-16-18z" fill="#4b3127"></path>
+    <path d="M158 132h12c9 0 16 7 16 16v92c0 10-7 18-16 18h-12z" fill="#b18d2a"></path>
+    <path d="M158 246h28v30c0 11-7 18-14 18s-14-7-14-18z" fill="#3f281f"></path>
+    <rect x="28" y="264" width="8" height="8" fill="#57382c"></rect>
+    <rect x="166" y="264" width="8" height="8" fill="#4b3127"></rect>
+    <path d="M68 264h84l20 164H48z" fill="#b8506e"></path>
+    <path d="M152 264h20l8 164h-24z" fill="#8f3b55"></path>
+    <path d="M48 428h124l-2 12H50z" fill="#7d3349"></path>
+    <rect x="68" y="258" width="84" height="18" fill="#9e405c"></rect>
+    <rect x="68" y="258" width="84" height="4" fill="#c05c79"></rect>
+    <path d="M94 276l-6 152h6l2-152z" fill="#a34460"></path>
+    <path d="M120 276l4 152h6l-4-152z" fill="#a34460"></path>
+    <path d="M138 278l8 150h4l-6-150z" fill="#9c4059"></path>
+    <path d="M76 280l-10 148h5l8-148z" fill="#c05c79" opacity=".6"></path>
+    <rect x="104" y="300" width="10" height="10" fill="#c05c79" opacity=".5"></rect>
+    <rect x="82" y="340" width="8" height="8" fill="#9e405c"></rect>
+    <rect x="128" y="360" width="12" height="10" fill="#9e405c"></rect>
+    <rect x="96" y="392" width="10" height="8" fill="#c05c79" opacity=".4"></rect>
+    <path d="M88 430l-2 0-2-70 6-60" stroke="#7d3349" stroke-width="2" fill="none" opacity=".6"></path>
+    <path d="M54 440h44v16H54z" fill="#e8e4e6"></path>
+    <path d="M122 440h44v16h-44z" fill="#e8e4e6"></path>
+    <rect x="54" y="450" width="44" height="6" fill="#cfc9cf"></rect>
+    <rect x="122" y="450" width="44" height="6" fill="#cfc9cf"></rect>
+    <rect x="54" y="440" width="44" height="3" fill="#f5f2f4"></rect>
+    <rect x="122" y="440" width="44" height="3" fill="#f5f2f4"></rect>
+  </symbol>
+</defs>
+</svg>
+
+<!-- ΓöÇΓöÇ Background ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ -->
+<div class="bg" aria-hidden="true">
+  <div class="bg-image"></div>
+  <div class="bg-glow"></div>
+  <div class="bg-tint"></div>
+  <div class="bg-vignette"></div>
+</div>
+
+<!-- ΓöÇΓöÇ Stage (1600 x 1000, scaled to fit) ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ -->
+<div class="stage" id="stage">
+
+  <!-- In-game HUD -->
+  <div class="hud" id="hud">
+    <div class="hud-topleft">
+      <div class="hud-stats">
+        <div class="hud-pill" data-hud="fps">
+          <svg class="ic" style="color:#a98cf7"><use href="#i-heart-pulse"></use></svg>
+          <span class="fps-value">60</span><span class="unit">FPS</span>
+        </div>
+        <div class="hud-pill" data-hud="ping">
+          <svg class="ic" style="color:#65d98a"><use href="#i-signal"></use></svg>
+          <span>0</span><span class="unit">ms</span>
+        </div>
+        <div class="hud-pill" data-hud="cps">
+          <svg class="ic" style="color:#a98cf7"><use href="#i-headset"></use></svg>
+          <span>0</span><span class="unit">0 CPS</span>
+        </div>
+      </div>
+      <div class="hud-pill hud-coords" data-hud="coordinates">
+        <svg class="ic" style="color:#a98cf7"><use href="#i-compass"></use></svg>
+        <span class="dim">X</span> <b>-57</b>
+        <span class="dim">Y</span> <b>175</b>
+        <span class="dim">Z</span> <b>60</b>
+        <span class="keycap-mini">W</span>
+      </div>
+    </div>
+
+    <div class="hud-clock hud-pill" data-hud="clock">
+      <svg class="ic" style="color:#a98cf7"><use href="#i-clock"></use></svg>
+      <span id="clockText">18:49</span>
+    </div>
+
+    <div class="keys" id="keys" data-hud="keystrokes">
+      <div class="keycap key-w">W</div>
+      <div class="keycap-row">
+        <div class="keycap">A</div><div class="keycap">S</div><div class="keycap">D</div>
+      </div>
+      <div class="keycap-row">
+        <div class="keycap wide">LMB</div><div class="keycap wide">RMB</div>
+      </div>
+      <div class="spacebar"></div>
+    </div>
+
+    <div class="crosshair" data-hud="crosshair"></div>
+
+    <div class="hotbar" data-hud="hotbar">
+      <div class="slot selected"><span class="item item-sword"></span></div>
+      <div class="slot"><span class="item item-block"></span><span class="count">64</span></div>
+      <div class="slot"><span class="item item-apple"></span></div>
+      <div class="slot"><span class="item item-potion"></span></div>
+      <div class="slot"></div>
+      <div class="slot"></div>
+      <div class="slot"></div>
+      <div class="slot"></div>
+      <div class="slot"><span class="item item-pearl"></span><span class="count">16</span></div>
+    </div>
+
+    <div class="inv-panel" data-hud="armor">
+      <div class="inv-player">
+        <svg viewBox="0 0 8 12" class="mini-player"><use href="#mini-player"></use></svg>
+      </div>
+      <div class="inv-grid">
+        <div class="inv-slot"></div><div class="inv-slot"></div><div class="inv-slot"></div><div class="inv-slot"></div>
+        <div class="inv-slot"></div><div class="inv-slot"></div><div class="inv-slot"></div><div class="inv-slot"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Menu -->
+  <div class="menu-wrap" id="menuWrap">
+    <div class="toast" id="toast">
+      <span class="toast-mark"><svg viewBox="0 0 100 100"><use href="#logo-mark"></use></svg></span>
+      <span class="toast-name">TimDLC</span>
+    </div>
+    <div class="menu" id="menu">
+      <aside class="sidebar">
+        <div class="brand">
+          <span class="brand-mark"><svg viewBox="0 0 100 100"><use href="#logo-mark"></use></svg></span>
+          <span class="brand-text">
+            <span class="brand-name">TimDLC</span>
+            <span class="brand-version">Version 0.55.0</span>
+          </span>
+        </div>
+        <nav class="nav" id="nav"><button class="nav-item active" data-page="home">
+      <svg class="ic" aria-hidden="true"><use href="#i-home"></use></svg><span>Home</span>
+    </button><div class="nav-section">Modules</div><button class="nav-item " data-page="combat">
+      <svg class="ic" aria-hidden="true"><use href="#i-swords"></use></svg><span>Combat</span>
+    </button><button class="nav-item " data-page="movement">
+      <svg class="ic" aria-hidden="true"><use href="#i-speed"></use></svg><span>Movement</span><span class="nav-count">1</span>
+    </button><button class="nav-item " data-page="visuals">
+      <svg class="ic" aria-hidden="true"><use href="#i-eye"></use></svg><span>Visuals</span><span class="nav-count">1</span>
+    </button><button class="nav-item " data-page="player">
+      <svg class="ic" aria-hidden="true"><use href="#i-user"></use></svg><span>Player</span>
+    </button><button class="nav-item " data-page="world">
+      <svg class="ic" aria-hidden="true"><use href="#i-cube"></use></svg><span>World</span>
+    </button><button class="nav-item " data-page="hud">
+      <svg class="ic" aria-hidden="true"><use href="#i-monitor"></use></svg><span>HUD</span><span class="nav-count">15</span>
+    </button><button class="nav-item " data-page="skin">
+      <svg class="ic" aria-hidden="true"><use href="#i-sparkle"></use></svg><span>Skin</span>
+    </button><div class="nav-section">Client</div><button class="nav-item " data-page="friends"><svg class="ic" aria-hidden="true"><use href="#i-users"></use></svg><span>Friends</span></button><button class="nav-item " data-page="settings"><svg class="ic" aria-hidden="true"><use href="#i-gear"></use></svg><span>Settings</span></button></nav>
+        <button class="sidebar-player" data-page="profile" id="sidebarPlayer">
+          <span class="avatar avatar-sm"><svg viewBox="0 0 8 8"><use href="#avatar-player"></use></svg></span>
+          <span class="sidebar-player-text">
+            <span class="sidebar-player-name">Player308</span>
+            <span class="sidebar-player-sub">View profile</span>
+          </span>
+        </button>
+      </aside>
+      <main class="main">
+        <div class="page-host" id="pageHost"></div>
+      </main>
+    </div>
+  </div>
+
+  <!-- Menu closed hint -->
+  <button class="closed-hint" id="closedHint">
+    <span class="closed-brand"><svg viewBox="0 0 100 100"><use href="#logo-mark"></use></svg></span>
+    <span>Press <kbd id="openKeyHint">Right Shift</kbd> to open TimDLC</span>
+  </button>
+</div>
+
+<!-- ΓöÇΓöÇ Splash ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ -->
+<div class="splash done" id="splash">
+  <div class="splash-bg"></div>
+  <div class="splash-content">
+    <div class="splash-logo"><svg viewBox="0 0 100 100"><use href="#logo-mark"></use></svg></div>
+    <div class="splash-word" aria-label="TimDLC">
+      <span style="animation-delay:.30s">T</span><span style="animation-delay:.36s">i</span><span style="animation-delay:.42s">m</span><span style="animation-delay:.48s">D</span><span style="animation-delay:.54s">L</span><span style="animation-delay:.60s">C</span>
+    </div>
+    <div class="splash-sub">a Minecraft 26.3 client</div>
+    <div class="splash-dots" id="splashDots"><button class="splash-dot sel" style="--dot:#8b7cf6" data-accent="0" aria-label="Purple"></button><button class="splash-dot" style="--dot:#5aa2f7" data-accent="1" aria-label="Blue"></button><button class="splash-dot" style="--dot:#4fd8d4" data-accent="2" aria-label="Cyan"></button><button class="splash-dot" style="--dot:#4ade80" data-accent="3" aria-label="Green"></button><button class="splash-dot" style="--dot:#f6c453" data-accent="4" aria-label="Amber"></button><button class="splash-dot" style="--dot:#f68a66" data-accent="5" aria-label="Orange"></button><button class="splash-dot" style="--dot:#f25c94" data-accent="6" aria-label="Pink"></button><button class="splash-dot" style="--dot:#d95fd8" data-accent="7" aria-label="Magenta"></button></div>
+    <div class="splash-hint" id="splashHint">Click anywhere to continue</div>
+  </div>
+  <div class="splash-foot">v0.55.0 ┬╖ made for Minecraft 26.3</div>
+</div>
+
+<script src="icons.js"></script>
+<script src="app.js"></script>
+
+
+</body></html>
